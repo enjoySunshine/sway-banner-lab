@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="644" height="951.745634920635" viewBox="0 0 644 951.745634920635">
+<rect width="644" height="951.745634920635" fill="#ffffff"/>
+<rect x="78" y="74" width="528" height="779.745634920635" fill="#fbfbfd" rx="8"/>
+<rect x="96" y="486.60" width="96" height="124.00" fill="#453a72"/>
+<text x="144.00" y="554.60" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">甲</text>
+<rect x="228" y="562.38" width="96" height="186.00" fill="#453a72"/>
+<text x="276.00" y="661.38" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">甲</text>
+<rect x="360" y="491.52" width="96" height="124.00" fill="#453a72"/>
+<text x="408.00" y="559.52" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">甲</text>
+<rect x="492" y="379.15" width="96" height="372.00" fill="#453a72"/>
+<text x="540.00" y="571.15" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">甲</text>
+<rect x="96" y="424.60" width="96" height="62.00" fill="#8a83b6"/>
+<text x="144.00" y="461.60" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">乙</text>
+<rect x="228" y="252.38" width="96" height="310.00" fill="#8a83b6"/>
+<text x="276.00" y="413.38" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">乙</text>
+<rect x="360" y="367.52" width="96" height="124.00" fill="#8a83b6"/>
+<text x="408.00" y="435.52" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">乙</text>
+<rect x="492" y="317.15" width="96" height="62.00" fill="#8a83b6"/>
+<text x="540.00" y="354.15" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">乙</text>
+<rect x="96" y="176.60" width="96" height="248.00" fill="#d6d1e8"/>
+<text x="144.00" y="306.60" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#3a3360" text-anchor="middle">丙</text>
+<rect x="228" y="190.38" width="96" height="62.00" fill="#d6d1e8"/>
+<text x="276.00" y="227.38" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#3a3360" text-anchor="middle">丙</text>
+<rect x="360" y="181.52" width="96" height="186.00" fill="#d6d1e8"/>
+<text x="408.00" y="280.52" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#3a3360" text-anchor="middle">丙</text>
+<rect x="492" y="255.15" width="96" height="62.00" fill="#d6d1e8"/>
+<text x="540.00" y="292.15" font-family="Noto Sans SC" font-size="17" font-weight="500" fill="#3a3360" text-anchor="middle">丙</text>
+<line x1="78" y1="610.60" x2="606" y2="610.60" stroke="#1f1f1f" stroke-width="1.6"/>
+<text x="68.00" y="615.60" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#1f1f1f" text-anchor="end">0</text>
+<text x="68.00" y="595.60" font-family="Noto Sans SC" font-size="14" font-weight="400" fill="#1f1f1f" text-anchor="end">零线</text>
+<path d="M144.00,174.60L144.00,162.60" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="144.00" y="156.60" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#2b2b2b" text-anchor="middle">7.0000</text>
+<path d="M276.00,188.38L276.00,176.38" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="276.00" y="170.38" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#2b2b2b" text-anchor="middle">6.7778</text>
+<path d="M408.00,179.52L408.00,167.52" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="408.00" y="161.52" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#2b2b2b" text-anchor="middle">6.9206</text>
+<path d="M540.00,253.15L540.00,241.15" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="540.00" y="235.15" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#2b2b2b" text-anchor="middle">5.7331</text>
+<path d="M144.00,612.60L144.00,624.60" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="144.00" y="638.60" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#2b2b2b" text-anchor="middle">0.0000</text>
+<path d="M276.00,750.38L276.00,762.38" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="276.00" y="776.38" font-family="DejaVu Sans" font-size="14" font-weight="600" fill="#a33636" text-anchor="middle">-2.2222</text>
+<path d="M408.00,617.52L408.00,629.52" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="408.00" y="643.52" font-family="DejaVu Sans" font-size="14" font-weight="600" fill="#a33636" text-anchor="middle">-0.0794</text>
+<path d="M540.00,753.15L540.00,765.15" stroke="#b9b3cf" stroke-width="1" fill="none"/>
+<text x="540.00" y="779.15" font-family="DejaVu Sans" font-size="14" font-weight="600" fill="#a33636" text-anchor="middle">-2.2669</text>
+<text x="144.00" y="877.75" font-family="Noto Sans SC" font-size="14" font-weight="400" fill="#5a5a5a" text-anchor="middle">第一列</text>
+<text x="276.00" y="877.75" font-family="Noto Sans SC" font-size="14" font-weight="400" fill="#5a5a5a" text-anchor="middle">第二列</text>
+<text x="408.00" y="877.75" font-family="Noto Sans SC" font-size="14" font-weight="400" fill="#5a5a5a" text-anchor="middle">第三列</text>
+<text x="540.00" y="877.75" font-family="Noto Sans SC" font-size="14" font-weight="400" fill="#5a5a5a" text-anchor="middle">第四列</text>
+<rect x="78.0" y="909.745634920635" width="15" height="15" fill="#d6d1e8" rx="2"/>
+<text x="99.00" y="922.75" font-family="Noto Sans SC" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">丙</text>
+<text x="118.00" y="922.75" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#6a6a6a" text-anchor="start">4 1 3 1</text>
+<rect x="254.0" y="909.745634920635" width="15" height="15" fill="#8a83b6" rx="2"/>
+<text x="275.00" y="922.75" font-family="Noto Sans SC" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">乙</text>
+<text x="294.00" y="922.75" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#6a6a6a" text-anchor="start">1 5 2 1</text>
+<rect x="430.0" y="909.745634920635" width="15" height="15" fill="#453a72" rx="2"/>
+<text x="451.00" y="922.75" font-family="Noto Sans SC" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">甲</text>
+<text x="470.00" y="922.75" font-family="DejaVu Sans" font-size="14" font-weight="400" fill="#6a6a6a" text-anchor="start">2 3 2 6</text>
+<text x="78.00" y="36.00" font-family="Noto Sans SC" font-size="19" font-weight="600" fill="#222" text-anchor="start">三层横幅 · 底边离开零线</text>
+<text x="588.00" y="36.00" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#8a8a8a" text-anchor="end">stack · stackOffsetWiggle</text>
+<text x="78.00" y="58.00" font-family="Noto Sans SC" font-size="12.5" font-weight="400" fill="#6a6a6a" text-anchor="start">四列厚度 甲 2 3 2 6 · 乙 1 5 2 1 · 丙 4 1 3 1（自下而上）</text>
+</svg>
